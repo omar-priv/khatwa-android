@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl"
+    android:fillViewport="true"
+    android:background="#10261B">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical|start"
+            android:layout_marginTop="8dp">
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_mark"
+                android:tint="#F7F9F7"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="خُطوة"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#F7F9F7"
+                android:fontFamily="@font/changa_variable"
+                android:layout_marginStart="8dp"/>
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="الأربعاء · ١٤ ديسمبر"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#B9CDBA"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#2D3E2F"
+            android:layout_marginTop="20dp"
+            android:padding="16dp"
+            android:paddingBottom="18dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical|start">
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_mark"
+                    android:tint="#F7F9F7"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="خُطوة"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#F7F9F7"
+                    android:fontFamily="@font/changa_variable"
+                    android:layout_marginStart="8dp"/>
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="الأربعاء · ١٤ ديسمبر"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#B9CDBA"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="20dp"/>
+
+            <ImageView
+                android:layout_width="43dp"
+                android:layout_height="43dp"
+                android:src="@drawable/ic_spark"
+                android:tint="@color/ink"
+                android:background="#FB591D"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="أثرٌ كامل!"
+                android:textSize="48sp"
+                android:textStyle="bold"
+                android:textColor="#F7F9F7"
+                android:fontFamily="@font/changa_variable"
+                android:layout_marginTop="10dp"
+                android:lineHeight="54sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="أكملت عادات اليوم الأربع. خطوة صغيرة اليوم، وفرق واضح بعد سنة."
+                android:textSize="14sp"
+                android:textColor="#B9CDBA"
+                android:layout_marginTop="9dp"
+                android:lineHeight="24sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="مسار اليوم"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#D4E867"
+                android:layout_marginTop="18dp"/>
+
+            <com.omar.khatwa.ui.TraceView
+                android:id="@+id/done_trace"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:layout_marginTop="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="سلسلة اليوم"
+                    android:textSize="10sp"
+                    android:textColor="#B9CDBA"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="١٣ يومًا متتاليًا"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#F7F9F7"
+                    android:fontFamily="@font/changa_variable"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="غدًا أثرٌ جديد ينتظرك. نفس العادات، وخطوة أسبق."
+                android:textSize="13sp"
+                android:textColor="#B9CDBA"
+                android:layout_marginTop="20dp"
+                android:lineHeight="24sp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="24dp">
+                <Button
+                    android:id="@+id/done_back"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:text="العودة إلى اليوم"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/ink"
+                    android:backgroundTint="#D4E867"
+                    android:fontFamily="@font/changa_variable"/>
+                <Button
+                    android:id="@+id/done_new_day"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="ابدأ يومًا جديدًا"
+                    android:textSize="13sp"
+                    android:textColor="#B9CDBA"
+                    android:background="@drawable/bg_goal"
+                    android:fontFamily="@font/changa_variable"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

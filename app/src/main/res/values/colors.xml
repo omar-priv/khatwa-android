@@ -1,0 +1,27 @@
+<resources>
+    <color name="paper">#E3EEE1</color>
+    <color name="paper_2">#F7F9F7</color>
+    <color name="app_bg">#F7F5F1</color>
+    <color name="surface">#FCFCFB</color>
+    <color name="ink">#10261B</color>
+    <color name="ink_2">#3A513B</color>
+    <color name="ink_3">#5B6A5C</color>
+    <color name="line">#C1CFC1</color>
+    <color name="line_soft">#E6EDE6</color>
+    <color name="accent">#FB591D</color>
+    <color name="accent_deep">#C44216</color>
+    <color name="accent_soft">#FBE4D6</color>
+    <color name="lime">#D4E867</color>
+    <color name="lime_soft">#EFF4CC</color>
+    <color name="sky">#A7D5F1</color>
+    <color name="sky_soft">#E4F0F9</color>
+    <color name="sky_ink">#1E5A8A</color>
+    <color name="neutral_soft">#EAEFEA</color>
+    <color name="dark_2">#2D3E2F</color>
+    <color name="dark_3">#4A5C4B</color>
+    <color name="on_dark_2">#E4EFE4</color>
+    <color name="on_dark_3">#B9CDBA</color>
+    <color name="black">#0A1411</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

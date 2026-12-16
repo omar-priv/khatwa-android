@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="اليوم" />
+    <item
+        android:id="@+id/nav_progress"
+        android:icon="@drawable/ic_chart"
+        android:title="التقدم" />
+    <item
+        android:id="@+id/nav_plan"
+        android:icon="@drawable/ic_target"
+        android:title="الأهداف" />
+</menu>

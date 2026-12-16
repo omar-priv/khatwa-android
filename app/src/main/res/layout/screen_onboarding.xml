@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl"
+    android:background="#F7F5F1"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical|start">
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_mark"
+            android:tint="@color/ink"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="خُطوة"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/ink"
+            android:fontFamily="@font/changa_variable"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_marginTop="16dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="١ / ٣"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="@color/ink"
+            android:fontFamily="@font/changa_variable"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:layout_marginTop="12dp">
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="34"
+            android:background="@color/ink"/>
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="66"
+            android:background="#E6EDE6"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ما هدفك هذا الأسبوع؟"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="@color/ink"
+        android:fontFamily="@font/changa_variable"
+        android:layout_marginTop="18dp"
+        android:lineHeight="49sp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="اختر هدفًا واحدًا، ونقوم بتقسيمه إلى خطوات يومية صغيرة."
+        android:textSize="14sp"
+        android:textColor="@color/ink_3"
+        android:layout_marginTop="8dp"/>
+
+    <LinearLayout
+        android:id="@+id/onboard_goal_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="18dp"/>
+
+    <Button
+        android:id="@+id/onboard_next"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:text="التالي"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#F7F9F7"
+        android:backgroundTint="@color/ink"
+        android:fontFamily="@font/changa_variable"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="يمكنك تغيير هدفك في أي وقت."
+        android:textSize="11sp"
+        android:textColor="@color/ink_3"
+        android:layout_marginTop="8dp"
+        android:gravity="center"/>
+</LinearLayout>

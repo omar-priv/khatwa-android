@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">خُطوة</string>
+    <string name="app_tagline">تطبيق لياقة يحوّل الأهداف إلى عادات يومية</string>
+
+    <!-- Hero -->
+    <string name="hero_meta">تطبيق جوال · ٢٠٢٦</string>
+    <string name="hero_title">خُطوة</string>
+    <string name="hero_lead">تطبيق يحوّل الأهداف إلى عادات يومية، مع تتبّع بصري بسيط.</string>
+    <string name="hero_action_live">جرّب النموذج الحيّ</string>
+    <string name="hero_action_screens">استعرض الواجهات</string>
+    <string name="fact_what">ما أنجزته</string>
+    <string name="fact_what_value">تصميم التطبيق · واجهات الجوال</string>
+    <string name="fact_focus">التركيز</string>
+    <string name="fact_focus_value">عادات يومية وتتبّع بصري</string>
+    <string name="fact_language">اللغة</string>
+    <string name="fact_language_value">عربية · تصميم RTL</string>
+
+    <!-- Idea -->
+    <string name="idea_eyebrow">الفكرة</string>
+    <string name="idea_headline_part1">من هدفٍ كبير</string>
+    <string name="idea_headline_part2">إلى خطوة صغيرة.</string>
+    <string name="idea_lead">معظم تطبيقات اللياقة تبدأ بطلبٍ كبير: التزم، اقِس، وسجّل كل شيء. النتيجة أن المستخدم يشعر بالتقصير قبل أن يبدأ.</string>
+    <string name="idea_body">«خُطوة» تقلب المعادلة. تختار هدفًا واحدًا، فيفكّكه التطبيق إلى عادات صغيرة تناسب يومك، ثم يعرض تقدّمك كـ«أثر» واحد يطول مع كل عادة تُنجزها. لا لوحات أرقام مرهقة، ولا رسوم بيانية تحتاج شرحًا.</string>
+    <string name="idea_quote">لا تحتاج إلى يومٍ مثالي. تحتاج فقط إلى الخطوة التالية.</string>
+    <string name="step1_label">اختر</string>
+    <string name="step1_title">هدفًا واحدًا</string>
+    <string name="step1_body">بدل قائمة طويلة من الخيارات، نبدأ بسؤال واحد: ما الهدف الذي يهمّك هذا الأسبوع؟</string>
+    <string name="step2_label">قسّم</string>
+    <string name="step2_title">إلى عادات صغيرة</string>
+    <string name="step2_body">يحوّل «أتحرك أكثر» إلى خطوات واضحة مثل: امشِ ٢٠ دقيقة، تمدّد ٥ دقائق، واشرب ٨ أكواب.</string>
+    <string name="step3_label">أكمل</string>
+    <string name="step3_title">وشاهد الأثر يطول</string>
+    <string name="step3_body">كل عادة مكتملة تضيء عقدة في «مسار اليوم». نظرة واحدة تكفي لتعرف أين أنت وما بقي.</string>
+    <string name="goal_move">أتحرك أكثر</string>
+    <string name="goal_move_sub">حركة خفيفة تدخل في يومك</string>
+    <string name="goal_sleep">أنام أفضل</string>
+    <string name="goal_sleep_sub">روتين هادئ يسبق النوم</string>
+    <string name="goal_water">أشرب ماءً أكثر</string>
+    <string name="goal_water_sub">ترطيب بسيط موزّع على اليوم</string>
+    <string name="goal_calm">أهدأ يوميًا</string>
+    <string name="goal_calm_sub">لحظات صغيرة تبعِد التوتر</string>
+
+    <!-- Screens -->
+    <string name="screens_eyebrow">الواجهات</string>
+    <string name="screens_headline">خمس شاشات،<br/>رحلة واحدة.</string>
+    <string name="screens_side">من اختيار الهدف إلى لحظة الإنجاز: كل شاشة تؤدي مهمة واحدة، وتترك مساحة للتنفّس.</string>
+    <string name="screen1_no">٠١</string>
+    <string name="screen1_tag">البداية</string>
+    <string name="screen1_title">اختيار الهدف</string>
+    <string name="screen1_body">بداية هادئة تحصر الاختيارات في هدف واحد، بلغة قريبة وواضحة بدل قائمة طويلة.</string>
+    <string name="screen2_no">٠٢</string>
+    <string name="screen2_tag">اليوم</string>
+    <string name="screen2_title">مسار اليوم</string>
+    <string name="screen2_body">«الأثر» يلخّص التقدّم في مشهد واحد، وتحته أربع عادات فقط قابلة للإنجاز بضغطة واحدة.</string>
+    <string name="screen3_no">٠٣</string>
+    <string name="screen3_tag">الخطة</string>
+    <string name="screen3_title">تفكيك الهدف</string>
+    <string name="screen3_body">«أتحرك أكثر» يتحوّل إلى أربع عادات بأيام وتذكير محدّدين، دون أن يبدو الأمر كجدول تدريب صارم.</string>
+    <string name="screen4_no">٠٤</string>
+    <string name="screen4_tag">التقدّم</string>
+    <string name="screen4_title">قراءة الأثر</string>
+    <string name="screen4_body">أسبوع كامل في سلّم بصري واحد ونِسَب واضحة للعادات، بعيدًا عن ازدحام اللوحات الرقمية.</string>
+    <string name="screen5_no">٠٥</string>
+    <string name="screen5_tag">الإنجاز</string>
+    <string name="screen5_title">لحظة الاكتمال</string>
+    <string name="screen5_body">مكافأة قصيرة تُغلق اليوم بهدوء وتفتح الشهية للغد: أثر مكتمل وسلسلة تكبر يومًا واحدًا.</string>
+    <string name="nav_prev">الشاشة السابقة</string>
+    <string name="nav_next">الشاشة التالية</string>
+
+    <!-- Prototype -->
+    <string name="proto_eyebrow">التجربة الحيّة</string>
+    <string name="proto_headline">جرّب «خُطوة» بنفسك.</string>
+    <string name="proto_lead">هذا ليس عرضًا ثابتًا. علّم العادات، أكمل أثر اليوم، تنقّل بين الشاشات، وغيّر الهدف من شاشة البداية. كل شيء هنا مبني ليعمل فعلًا.</string>
+    <string name="proto_live_label">أثر اليوم</string>
+    <string name="proto_step_onboarding">البداية</string>
+    <string name="proto_step_onboarding_sub">اختر هدف الأسبوع</string>
+    <string name="proto_step_home">اليوم</string>
+    <string name="proto_step_home_sub">علّم عاداتك وشاهد الأثر</string>
+    <string name="proto_step_plan">الخطة</string>
+    <string name="proto_step_plan_sub">كيف تفكّك الهدف إلى عادات</string>
+    <string name="proto_step_progress">التقدّم</string>
+    <string name="proto_step_progress_sub">سلّم الأسبوع ونِسَب الالتزام</string>
+    <string name="proto_step_done">الإنجاز</string>
+    <string name="proto_step_done_sub">لحظة اكتمال أثر اليوم</string>
+    <string name="proto_tip_body">جرّب: اضغط على «نَم قبل ١١» في شاشة اليوم لتُكمل أثرك وتشاهد لحظة الإنجاز.</string>
+    <string name="proto_reset">أعد ضبط النموذج</string>
+    <string name="proto_hint">النموذج تفاعلي بالكامل — جرّب الضغط على العادات</string>
+    <string name="tab_home">اليوم</string>
+    <string name="tab_progress">التقدّم</string>
+    <string name="tab_plan">الأهداف</string>
+    <string name="btn_next_week">ابدأ الأسبوع</string>
+    <string name="btn_back_home">العودة إلى اليوم</string>
+    <string name="btn_new_day">ابدأ يومًا جديدًا</string>
+
+    <!-- System / Design -->
+    <string name="system_eyebrow">النظام البصري</string>
+    <string name="system_headline">قليل العناصر،<br/>كثير المعنى.</string>
+    <string name="system_lead">ألوان قليلة، خطّان فقط، وعنصر بصري واحد يتكرّر في كل شاشة. هذا التقشّف المقصود يجعل التتبّع أسرع والفهم أسهل.</string>
+    <string name="sys_colors">الألوان</string>
+    <string name="sys_colors_sub">٦ أدوار واضحة</string>
+    <string name="sys_type">الخطوط</string>
+    <string name="sys_type_sub">عرض + نص</string>
+    <string name="sys_trace">العنصر المميز: «الأثر»</string>
+    <string name="sys_trace_sub">تتبّع بصري بسيط</string>
+    <string name="sys_trace_desc">مسار واحد يربط عادات اليوم. كل عادة مكتملة تضيء عقدتها وتمتدّ بعدها الخطوة التالية، فيتكّون الأثر تدريجيًا حتى يكتمل.</string>
+    <string name="sys_parts">المكوّنات</string>
+    <string name="sys_parts_sub">مكتبة صغيرة ومتّسقة</string>
+
+    <!-- Closing -->
+    <string name="closing_eyebrow">ما أنجزته</string>
+    <string name="closing_title">خطوة واحدة<br/>تكفي لتبدأ.</string>
+    <string name="closing_lead">من فهم الهدف، إلى تفكيكه إلى عادات يومية، إلى واجهة تتبّع بصرية بسيطة ونموذج تفاعلي كامل يعمل في المتصفح.</string>
+    <string name="closing_cta">أعد تجربة النموذج</string>
+    <string name="dl1_title">تصميم التطبيق</string>
+    <string name="dl1_body">هيكلة الرحلة، تدفّق اختيار الهدف، وتصميم العادات اليومية.</string>
+    <string name="dl2_title">واجهات الجوال</string>
+    <string name="dl2_body">خمس شاشات أساسية باتجاه RTL، بنظام بصري موحّد وقابل للتوسّع.</string>
+    <string name="dl3_title">التتبّع البصري «الأثر»</string>
+    <string name="dl3_body">لغة مرئية خاصة بالتطبيق تحوّل الإنجاز اليومي إلى مسار واضح.</string>
+    <string name="dl4_title">نموذج تفاعلي</string>
+    <string name="dl4_body">نسخة حيّة قابلة للتجربة في المتصفح دون أي إضافات خارجية.</string>
+
+    <!-- Footer -->
+    <string name="footer_line">تطبيق لياقة · تصميم تطبيق وواجهات · ٢٠٢٦</string>
+    <string name="to_top">إلى الأعلى</string>
+    <string name="skip_to_content">تخطَّ إلى المحتوى</string>
+</resources>
