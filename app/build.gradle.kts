@@ -22,7 +22,9 @@ android {
         release {
             isMinifyEnabled = false
             isShrinkResources = false
-            signingConfig = null
+            // Test distribution: sign the release APK with the standard debug key.
+            // Replace with a private release keystore before publishing to Google Play.
+            signingConfig = signingConfigs.getByName("debug")
         }
         debug {
             isMinifyEnabled = false
